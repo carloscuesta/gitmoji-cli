@@ -69,7 +69,7 @@
     "@babel/preset-flow": "7.29.7",
     "@babel/preset-typescript": "^7.29.7",
     "@types/jest": "^30.0.0",
-    "@types/update-notifier": "^6.0.8",
+    "@types/update-notifier": "^6.0.9",
     "@typescript-eslint/eslint-plugin": "^5.62.0",
     "@typescript-eslint/parser": "^5.62.0",
     "babel-plugin-module-extension-resolver": "^1.0.0-rc.2",
