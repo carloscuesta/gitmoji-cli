@@ -86,7 +86,7 @@
     "jest-mock-process": "2.0.0",
     "lint-staged": "16.3.3",
     "pkg": "5.8.1",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "turbo": "^2.11.10",
     "typescript": "^6.0.3"
   },
